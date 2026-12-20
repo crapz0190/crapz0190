@@ -1,16 +1,21 @@
-## Hi there 👋
+![Banner de perfil](./banner_github.jpeg)
 
-<!--
-**crapz0190/crapz0190** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hola, soy Claudio 👋
 
-Here are some ideas to get you started:
+Estudiante de **Licenciatura en Inteligencia Artificial** (Universidad de Palermo) enfocado en **Análisis de Datos** y **Desarrollo Backend**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente construyo proyectos prácticos aplicando SQL, Excel, Power BI y Python para resolver problemas reales de gestión y análisis comercial.
+
+---
+
+#### 🚀 En qué estoy trabajando
+- 📊 **Portafolio de Análisis de Datos:** Ejercicios y proyectos en SQL (PostgreSQL), Excel y Power BI.
+- ⚙️ **[Commercial Management System](https://github.com/crapz0190/commercial-management-system):** Backend MVP en Python (FastAPI) y PostgreSQL para la gestión de un comercio real.
+
+#### 🛠️ Tecnologías y herramientas
+- **Datos & BI:** SQL · PostgreSQL · Excel · Power BI
+- **Backend & Dev:** Python · FastAPI · Git · GitHub · GNU/Linux (Debian/Ubuntu)
+
+#### 📫 Contacto
+- LinkedIn: www.linkedin.com/in/claudio-arispe
+
